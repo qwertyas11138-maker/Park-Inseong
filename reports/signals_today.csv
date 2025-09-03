@@ -1,0 +1,4 @@
+date,ticker,close,SMA20,SMA50,signal,position,crossover,buyhold_cum%,strategy_cum%,csv,chart
+2025-09-03,AAPL,,228.7554,216.6789,1,1,,6.97,-18.82,data\AAPL_data.csv,charts\AAPL_chart.png
+2025-09-03,MSFT,,512.8285,508.6149,1,1,,24.35,6.9,data\MSFT_data.csv,charts\MSFT_chart.png
+2025-09-03,NVDA,,178.902,171.608,1,1,,58.88,-8.97,data\NVDA_data.csv,charts\NVDA_chart.png

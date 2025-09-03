@@ -1,0 +1,2 @@
+date,tickers,period,strategy_avg_cum%,buyhold_avg_cum%,sp500_cum%,signals_file
+2025-09-03 23:34:20,"AAPL,MSFT,NVDA",1y,-6.96,30.07,16.53,reports\signals_today.csv
